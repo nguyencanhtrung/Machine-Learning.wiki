@@ -1,0 +1,1 @@
+Có ông nào chứng minh được công thức Normal equation dùng trong Linear Regression for multiple features ko?
